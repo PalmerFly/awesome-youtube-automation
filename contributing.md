@@ -14,4 +14,4 @@ How to add one:
 - Add it at the bottom of the right section, as `- [Name](link) - Description.`
 - The description starts with a capital letter, ends with a period and says what the project does, without marketing words.
 
-The **Tested** mark can't be requested in a pull request. We add it after running the project ourselves, as described in [tested](tested/README.md).
+The **Tested** marks can't be requested in a pull request. We add it after running the project ourselves, as described in [tested](tested/README.md).

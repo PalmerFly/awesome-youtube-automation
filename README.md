@@ -4,7 +4,7 @@
 
 Every project here has an open-source license, a commit in the last six months and a README that explains how to install it. Tools that only work with a paid plan, or that need an unofficial way to upload, are left out.
 
-Projects marked **Tested** were installed and run by hand, following only their own README. The checks and each report are in [tested](tested/README.md).
+Projects marked **Tested** or **Tested, with fixes** were installed and run following only their own README. The checks and each report are in [tested](tested/README.md).
 
 ## Contents
 
@@ -55,18 +55,22 @@ Translate a video and dub it into other languages.
 
 ## Video editing and rendering
 
-Edit, cut and render video from code or with an open-source editor.
+Edit, cut and render video from code or with an open-source editor. Comparison, test results and commands: [open-source video editors for YouTube Shorts](docs/open-source-video-editors-for-youtube-shorts.md).
 
 - [FFmpeg](https://github.com/FFmpeg/FFmpeg) - Command-line tool behind almost every video pipeline: cut, join, convert and burn captions.
 - [MoviePy](https://github.com/Zulko/moviepy) - Python library to edit video from code.
 - [Concat](https://github.com/jub0t/Concat) - Open-source video editor, as an alternative to CapCut, with an MCP server.
+- [Shotcut](https://github.com/mltframework/shotcut) - Cross-platform video editor whose engine, melt, renders projects from the command line ([Tested](tested/mltframework--shotcut.md)).
+- [OpenShot](https://github.com/OpenShot/openshot-qt) - Video editor with a command line made for agents and a YouTube Shorts export preset ([Tested](tested/openshot--openshot-qt.md)).
+- [Drift](https://github.com/CutWire-Studios/Drift) - Desktop video editor with a headless mode that exposes an MCP server ([Tested, with fixes](tested/cutwire-studios--drift.md)).
+- [Shorts](https://github.com/MarioRodrigues10/shorts) - Local short-form editor with auto captions and editing by transcript, as an alternative to CapCut ([Tested, with fixes](tested/mariorodrigues10--shorts.md)).
 
 ## Short clipping
 
 Turn long videos and streams into YouTube Shorts, as open-source alternatives to OpusClip.
 
 - [AutoClip](https://github.com/zhouxiaoka/autoclip) - Local clipping tool with an MCP server, as an alternative to OpusClip.
-- [OpenShorts](https://github.com/mutonby/openshorts) - Detects the strongest moments, follows faces and exports 9:16 clips with captions.
+- [OpenShorts](https://github.com/mutonby/openshorts) - Detects the strongest moments, follows faces and exports 9:16 clips with captions ([Tested, with fixes](tested/mutonby--openshorts.md)).
 - [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) - Turns long YouTube videos into Shorts with AI highlight detection.
 - [PeakCut](https://github.com/haziqahmedqasmi/PeakCut) - Captioned 9:16 clips from long videos and live streams.
 
