@@ -64,6 +64,7 @@ Edit, cut and render video from code or with an open-source editor. Comparison, 
 - [OpenShot](https://github.com/OpenShot/openshot-qt) - Video editor with a command line made for agents and a YouTube Shorts export preset ([Tested](tested/openshot--openshot-qt.md)).
 - [Drift](https://github.com/CutWire-Studios/Drift) - Desktop video editor with a headless mode that exposes an MCP server ([Tested, with fixes](tested/cutwire-studios--drift.md)).
 - [Shorts](https://github.com/MarioRodrigues10/shorts) - Local short-form editor with auto captions and editing by transcript, as an alternative to CapCut ([Tested, with fixes](tested/mariorodrigues10--shorts.md)).
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - CLI and MCP tools for coding agents to trim footage, add captions and render a checked MP4.
 
 ## Short clipping
 
