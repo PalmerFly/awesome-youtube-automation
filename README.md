@@ -27,6 +27,7 @@ Open-source tools that automate several steps of a YouTube channel, from the top
 
 - [youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent) - Self-hosted agent that researches topics, writes scripts, makes the video, publishes after approval and reads the analytics. Works with several AI providers.
 - [youtube-channel-automation](https://github.com/PalmerFly/youtube-channel-automation) - Agent skill that plans, writes, makes and schedules long videos and Shorts through the official YouTube API, and reports each video against the channel's median.
+- [claude-youtube-editor](https://github.com/hassancs91/claude-youtube-editor) - Takes a raw recording to a published video: cut, visuals, voice, thumbnail and a private upload through the YouTube API.
 
 ## Ideas, research and scripts
 
@@ -44,6 +45,13 @@ Faceless video generators: a whole video, with voice, images and captions, from 
 - [faceless-youtube-video-creator-skill](https://github.com/zentesimal/faceless-youtube-video-creator-skill) - Claude Code skill that makes faceless videos on your computer, from the topic to the thumbnail.
 - [RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot) - Turns Reddit threads into narrated videos with one command.
 - [NarratoAI](https://github.com/linyqh/NarratoAI) - Writes a commentary for an existing video and edits the video to match it.
+- [Stickman Video Director](https://github.com/doorlessai/stickman-video-director) - Agent skill that turns a script or article into a narrated, captioned stickman video in 20 styles, for faceless channels.
+- [Explainer Video](https://github.com/doorlessai/explainer-video) - Renders explainer videos in code (Three.js, WebGL, Canvas) in 100+ styles, with voice, captions and sound.
+- [cinecode](https://github.com/sarpstar/cinecode) - A coding agent writes the script, builds every frame in code and renders a finished MP4, for Shorts or long videos.
+- [Shorts Studio Skills](https://github.com/fahniazz/shorts-studio-skills) - Agent skills for vertical 3D and Minecraft story Shorts with word-synced captions, rendered locally with Remotion.
+- [LumReels](https://github.com/lumtekvn/lumreels) - Turns a piece of text into a vertical video in 160+ animated styles, with music and voice-over.
+- [AI Faceless Video Generator](https://github.com/SamurAIGPT/AI-Faceless-Video-Generator) - Generates a script, voice and animated talking face from a topic.
+- [claude-faceless-shorts-creator](https://github.com/hassancs91/claude-faceless-shorts-creator) - Claude Code pipelines for faceless Shorts with ElevenLabs voice, word-synced captions and frame-by-frame checks.
 
 ## Voice and dubbing
 
@@ -65,6 +73,9 @@ Edit, cut and render video from code or with an open-source editor. Comparison, 
 - [Drift](https://github.com/CutWire-Studios/Drift) - Desktop video editor with a headless mode that exposes an MCP server ([Tested, with fixes](tested/cutwire-studios--drift.md)).
 - [Shorts](https://github.com/MarioRodrigues10/shorts) - Local short-form editor with auto captions and editing by transcript, as an alternative to CapCut ([Tested, with fixes](tested/mariorodrigues10--shorts.md)).
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - CLI and MCP tools for coding agents to trim footage, add captions and render a checked MP4.
+- [Editkin](https://github.com/Hao0321/Editkin) - Local video editor with an editable timeline and an MCP server so AI tools can edit through structured commands.
+- [Claude Remotion Skill](https://github.com/haidrrrry/claude-remotion-skill) - Claude skill for motion graphics and word-synced captions with Remotion.
+- [ghost-editor](https://github.com/kurbaitaev/ghost-editor) - Claude Code skill that edits a raw talking-head recording into a vertical reel in 21 styles, rendered on a Mac.
 
 ## Short clipping
 
@@ -74,6 +85,8 @@ Turn long videos and streams into YouTube Shorts, as open-source alternatives to
 - [OpenShorts](https://github.com/mutonby/openshorts) - Detects the strongest moments, follows faces and exports 9:16 clips with captions ([Tested, with fixes](tested/mutonby--openshorts.md)).
 - [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) - Turns long YouTube videos into Shorts with AI highlight detection.
 - [PeakCut](https://github.com/haziqahmedqasmi/PeakCut) - Captioned 9:16 clips from long videos and live streams.
+- [Clips Studio](https://github.com/ColinGPT9/clips-studio) - Local AI clipper that cuts long videos into captioned Shorts and can publish them to your channel through YouTube OAuth.
+- [HotClip](https://github.com/xixihhhh/hotclip) - Local alternative to OpusClip that finds highlights in long videos and turns them into captioned vertical Shorts.
 
 ## Captions and transcripts
 
