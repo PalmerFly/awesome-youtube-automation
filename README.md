@@ -28,6 +28,8 @@ Open-source tools that automate several steps of a YouTube channel, from the top
 - [youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent) - Self-hosted agent that researches topics, writes scripts, makes the video, publishes after approval and reads the analytics. Works with several AI providers.
 - [youtube-channel-automation](https://github.com/PalmerFly/youtube-channel-automation) - Agent skill that plans, writes, makes and schedules long videos and Shorts through the official YouTube API, and reports each video against the channel's median.
 - [claude-youtube-editor](https://github.com/hassancs91/claude-youtube-editor) - Takes a raw recording to a published video: cut, visuals, voice, thumbnail and a private upload through the YouTube API.
+- [video-agent-skills](https://github.com/Melvynx/video-agent-skills) - Claude Code skills to script, edit, translate and publish Shorts and long videos, with a local render engine.
+- [YAAS](https://github.com/raunakpatil/youtube-agentic-ai-studio) - Local app that researches and fact-checks a topic, writes and voices the script, renders the video and schedules the upload.
 
 ## Ideas, research and scripts
 
@@ -52,6 +54,7 @@ Faceless video generators: a whole video, with voice, images and captions, from 
 - [LumReels](https://github.com/lumtekvn/lumreels) - Turns a piece of text into a vertical video in 160+ animated styles, with music and voice-over.
 - [AI Faceless Video Generator](https://github.com/SamurAIGPT/AI-Faceless-Video-Generator) - Generates a script, voice and animated talking face from a topic.
 - [claude-faceless-shorts-creator](https://github.com/hassancs91/claude-faceless-shorts-creator) - Claude Code pipelines for faceless Shorts with ElevenLabs voice, word-synced captions and frame-by-frame checks.
+- [shorts-kit](https://github.com/howznguyen/shorts-kit) - Coding-agent kit for narrated vertical Shorts with Remotion, from facts and script to voice, render and cover.
 
 ## Voice and dubbing
 
@@ -87,6 +90,8 @@ Turn long videos and streams into YouTube Shorts, as open-source alternatives to
 - [PeakCut](https://github.com/haziqahmedqasmi/PeakCut) - Captioned 9:16 clips from long videos and live streams.
 - [Clips Studio](https://github.com/ColinGPT9/clips-studio) - Local AI clipper that cuts long videos into captioned Shorts and can publish them to your channel through YouTube OAuth.
 - [HotClip](https://github.com/xixihhhh/hotclip) - Local alternative to OpusClip that finds highlights in long videos and turns them into captioned vertical Shorts.
+- [Clip Anything](https://github.com/SamurAIGPT/Clip-Anything) - Finds and cuts any moment in a video from a plain-language prompt.
+- [ViralMint](https://github.com/openclaw-easy/ViralMint) - Desktop app that turns long videos into captioned vertical clips, as an alternative to OpusClip.
 
 ## Captions and transcripts
 
@@ -110,6 +115,11 @@ Upload and schedule YouTube videos through the official API.
 
 - [youtubeuploader](https://github.com/porjo/youtubeuploader) - Command-line tool to upload videos with title, description, thumbnail and publish date.
 - [Postiz](https://github.com/gitroomhq/postiz-app) - Self-hosted scheduler for social networks, YouTube included.
+- [Brightbean Studio](https://github.com/brightbeanxyz/brightbean-studio) - Self-hosted social media manager that schedules and publishes to YouTube and 10+ networks, with an API and an MCP server.
+- [TryPost](https://github.com/trypostit/trypost) - Self-hosted scheduler for YouTube, TikTok, Instagram and more, made to be driven by AI agents through MCP.
+- [postiz-cheap](https://github.com/SamurAIGPT/postiz-cheap) - Self-hosted scheduler with a content calendar and an API, as a lighter alternative to Postiz.
+- [Postmill](https://github.com/postmill-ai/postmill-app) - Self-hosted social media manager with a design editor that schedules posts to YouTube and 10+ networks.
+- [Cogsend](https://github.com/cogsend/cogsend) - Scheduler that runs on your own Cloudflare account and publishes to YouTube, X, LinkedIn and more.
 
 ## Analytics
 
