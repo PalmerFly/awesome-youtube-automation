@@ -102,4 +102,4 @@ Not when we checked on 2026-12-17: it is being rewritten and its editor was not 
 
 ---
 
-Back to [Awesome YouTube Automation](../README.md). The full write-up of this test, with ten projects tried, is on [Open Source Hub](https://theopensourcehub.com/blog/best-open-source-shorts-video-editors).
+Back to [Awesome YouTube Automation](../README.md). The full write-up of this test, with ten projects tried, is on [Open Source Hub](https://theopensourcehub.com/benchmarks/best-open-source-shorts-video-editors).

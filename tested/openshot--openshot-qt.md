@@ -28,4 +28,4 @@ The CLI runs headless sessions with JSON output. We trimmed 2:25 to 3:04.5, set 
 
 Quality 4 out of 5. The CLI does not transcribe: the subtitle text came from a separate Whisper run. There is only an x86_64 build for macOS, so Apple Silicon Macs run it through Rosetta.
 
-Full comparison of the ten projects tried: [Open Source Hub](https://theopensourcehub.com/blog/best-open-source-shorts-video-editors).
+Full comparison of the ten projects tried: [Open Source Hub](https://theopensourcehub.com/benchmarks/best-open-source-shorts-video-editors).

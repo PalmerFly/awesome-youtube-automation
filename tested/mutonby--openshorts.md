@@ -28,4 +28,4 @@ Installed with Python 3.11 and newer mediapipe, numpy and opencv in place of the
 
 The most automatic project of the test: the only one that chose the moments and followed the speaker on its own. The command line is documented only in `--help` and its CLAUDE.md.
 
-Full comparison of the ten projects tried: [Open Source Hub](https://theopensourcehub.com/blog/best-open-source-shorts-video-editors).
+Full comparison of the ten projects tried: [Open Source Hub](https://theopensourcehub.com/benchmarks/best-open-source-shorts-video-editors).

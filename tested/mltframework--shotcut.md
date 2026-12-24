@@ -33,4 +33,4 @@ melt short.mlt -consumer avformat:output.mp4 vcodec=libx264 acodec=aac crf=20
 
 Best result of the ten projects in this test (quality 4 out of 5). There is no high-level command: you write MLT XML, and the first render came out as a single frame until the clip length was set. Shotcut's MCP scripting API is experimental and needs the app open.
 
-Full comparison of the ten projects tried: [Open Source Hub](https://theopensourcehub.com/blog/best-open-source-shorts-video-editors).
+Full comparison of the ten projects tried: [Open Source Hub](https://theopensourcehub.com/benchmarks/best-open-source-shorts-video-editors).

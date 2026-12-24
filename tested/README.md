@@ -40,4 +40,4 @@ Template: [TEMPLATE.md](TEMPLATE.md).
 | Drift | 2026-12-17 | Tested, with fixes | [cutwire-studios--drift.md](cutwire-studios--drift.md) |
 | Shorts | 2026-12-17 | Tested, with fixes | [mariorodrigues10--shorts.md](mariorodrigues10--shorts.md) |
 
-These five come from one hands-on test: the same 9:40 interview turned into a 9:16 short with subtitles. The write-up with all ten projects tried is on [Open Source Hub](https://theopensourcehub.com/blog/best-open-source-shorts-video-editors).
+These five come from one hands-on test: the same 9:40 interview turned into a 9:16 short with subtitles. The write-up with all ten projects tried is on [Open Source Hub](https://theopensourcehub.com/benchmarks/best-open-source-shorts-video-editors).

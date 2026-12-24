@@ -28,4 +28,4 @@ Started the AppImage with Xvfb inside a Linux container and drove it through its
 
 An MCP server inside a desktop editor is useful for agents. On macOS it needs macOS 26 today.
 
-Full comparison of the ten projects tried: [Open Source Hub](https://theopensourcehub.com/blog/best-open-source-shorts-video-editors).
+Full comparison of the ten projects tried: [Open Source Hub](https://theopensourcehub.com/benchmarks/best-open-source-shorts-video-editors).

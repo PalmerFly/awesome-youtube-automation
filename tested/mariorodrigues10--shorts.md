@@ -28,4 +28,4 @@ Installed with uv and bun, switched to another transcriber after the default one
 
 A young project (two months old at test time) that works locally at $0 once the setup frictions are sorted out.
 
-Full comparison of the ten projects tried: [Open Source Hub](https://theopensourcehub.com/blog/best-open-source-shorts-video-editors).
+Full comparison of the ten projects tried: [Open Source Hub](https://theopensourcehub.com/benchmarks/best-open-source-shorts-video-editors).
